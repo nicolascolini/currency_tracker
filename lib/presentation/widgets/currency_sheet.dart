@@ -1,3 +1,4 @@
+
 import 'package:currency_tracker/core/failures/failure.dart';
 import 'package:currency_tracker/core/patterns/command.dart';
 import 'package:currency_tracker/domain/entities/currency.dart';
